@@ -1,6 +1,6 @@
 # Zhan Yang · 个人主页
 
-从头编写的静态个人主页。英文双栏、浅色纸面与普通衬线排版；桌面左侧为个人信息，右侧为经历、项目和文章，手机端纵向排列，不依赖 Hamilton、Jekyll、JavaScript 或其他网站模板。
+从头编写的静态个人主页。英文双栏、浅色纸面与普通衬线排版；桌面左侧为个人信息和文章索引，右侧为自我介绍与经历，手机端纵向排列，不依赖 Hamilton、Jekyll、JavaScript 或其他网站模板。
 
 ## 本地查看
 
@@ -12,7 +12,7 @@ python3 -m http.server 4173
 
 ## 编辑
 
-- `index.html`：个人介绍、文章索引、经历、项目、社交链接。
+- `index.html`：个人介绍、文章索引、经历、社交链接。
 - `assets/style.css`：响应式排版与打印样式。
 - `assets/images/avatar.png`：用户提供的插画。当前发布内容不含个人照片。
 - `assets/icons/`：本地托管的平台图标。

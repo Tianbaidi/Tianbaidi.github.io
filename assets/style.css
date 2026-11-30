@@ -56,8 +56,6 @@ section + section { margin-top: 26px; }
 .date, time { color: var(--muted); font-size: 12px; white-space: nowrap; }
 .role { color: var(--muted); font-size: 12px; margin-top: 3px; }
 .activities .role + p { margin-top: 6px; font-size: 14px; }
-.projects { font-size: 14px; }
-.projects li + li { margin-top: 7px; }
 .profile-notes { border-top: 1px solid var(--rule); margin-top: 22px; padding-top: 16px; }
 .profile-notes h2 { font-size: 16px; margin-bottom: 10px; }
 .notes { margin-top: 0; }

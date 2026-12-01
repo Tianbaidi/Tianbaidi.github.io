@@ -92,3 +92,7 @@ footer { border-top: 1px solid var(--rule); margin-top: 25px; padding: 13px 0 25
   .skip-link { display: none; }
   a { text-decoration: none; }
 }
+
+main.paper-page { display: block; max-width: 760px; padding-bottom: 40px; }
+.paper-page nav { font-size: 14px; margin-bottom: 24px; }
+.paper-page article section { margin-top: 28px; }

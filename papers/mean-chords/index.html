@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mean chords above the quadratic exponent · Z. Yang</title>
-  <meta name="description" content="A sharp mean-chord inequality for closed curves, including exponents above two. First draft by Z. Yang, 1 December 2026.">
+  <title>The mean chord inequality for closed plane curves and its sharp exponent · Z. Yang</title>
+  <meta name="description" content="Zhan Yang and Jianfeng Huang prove that the circle uniquely maximizes mean chord moments through exponent three at every fixed arclength separation.">
   <link rel="canonical" href="https://tianbaidi.github.io/papers/mean-chords/">
   <link rel="icon" href="../../assets/icons/monogram.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/style.css">
@@ -13,15 +13,19 @@
   <main class="paper-page">
     <nav aria-label="Site"><a href="../../">← Zhan Yang</a></nav>
     <article>
-      <h1>Mean chords above the quadratic exponent</h1>
-      <p class="affiliation">Z. Yang · First draft · <time datetime="2026-12-01">1 December 2026</time></p>
-      <p><a href="mean-chords.pdf?draft=1">Read the manuscript (PDF, 3 pages)</a></p>
-      <section aria-labelledby="proof-update">
-        <h2 id="proof-update">Author update</h2>
-        <p><time datetime="2026-12-03">3 December 2026</time></p>
-        <p>We have completed a computer-free proof of the sharp exponent in the planar case. We will release the manuscript after checking the proof.</p>
-        <p>The following theorem is our latest result.</p>
-        <h3 class="theorem-title" id="theorem-1">Theorem 1</h3>
+      <h1>The mean chord inequality for closed plane curves and its sharp exponent</h1>
+      <p class="affiliation">Zhan Yang and Jianfeng Huang · Preprint · <time datetime="2026-12-31">31 December 2026</time></p>
+      <p><a href="mean-chords-2026-12-31.pdf">Read the preprint (PDF, 19 pages)</a> · <a href="#proof">Proof outline</a> · <a href="#proof-update">Version history</a></p>
+
+      <section aria-labelledby="motivation">
+        <h2 id="motivation">From random points to a fixed separation</h2>
+        <p>The project grew out of a search for a new proof of an elementary probability result. Choose two points independently and uniformly by arclength on a closed curve of given length. How large can the expected cube of their straight-line distance be?</p>
+        <p>We can first fix the distance between the points along the curve and slide them together around it. On a circle every chord at this separation has the same length. A deformation can lengthen some chords at the expense of others. Cubing the lengths gives the longer chords more weight. Can their gain outweigh the loss?</p>
+        <p>The circle uniquely maximizes the cubic average at every separation. Averaging over the separation gives the sharp bound 4<i>L</i><sup>3</sup>/(3π<sup>4</sup>) for two independent points on a curve of length <i>L</i>. Three is the largest exponent that works at every fixed separation. For independent points, our results leave the range 3 &lt; <i>p</i> ≤ 2√3 undecided.</p>
+      </section>
+
+      <section aria-labelledby="theorem-1">
+        <h2 id="theorem-1">Theorem 1</h2>
         <p>Let <i>γ</i> : ℝ/<i>L</i>ℤ → ℝ² be absolutely continuous with |<i>γ</i>′| = 1 almost everywhere. For 0 &lt; <i>u</i> ≤ <i>L</i>/2 and 0 &lt; <i>p</i> ≤ 3,</p>
         <div class="theorem-equation">
           <math display="block">
@@ -48,18 +52,23 @@
             <mo>.</mo>
           </math>
         </div>
-        <p>Equality at any one such pair (<i>u</i>, <i>p</i>) holds exactly for a circle traversed once. For every <i>p</i> &gt; 3, there is a smooth strictly convex counterexample at <i>u</i> = <i>L</i>/2.</p>
-        <p>We thank Jianfeng Huang (<span lang="zh">黄建峰</span>) of Harbin Normal University.</p>
+        <p>Equality at any one such pair (<i>u</i>, <i>p</i>) holds exactly for a circle traversed once. For every <i>p</i> &gt; 3, ellipses of the same perimeter arbitrarily close to the circle give a strictly larger average at <i>u</i> = <i>L</i>/2.</p>
       </section>
-      <section aria-labelledby="result">
-        <h2 id="result">Result of the first draft</h2>
-        <p>Take two points a fixed arclength apart and slide them together around a closed curve. How large can the average <i>p</i>th power of their straight-line distance be?</p>
-        <p>Among closed curves of a given length in Euclidean space of dimension at least two, the circle traced once uniquely maximizes this average for every exponent 0 &lt; <i>p</i> ≤ 12/5 and every positive arclength separation up to half the perimeter.</p>
-        <p>To reach the range above two, the proof compares each chord, normalized by its length on the circle, with the unit tangent at the midpoint of the arc. The deficit in the quadratic inequality controls their mean squared difference. Averaging over the separation gives the same maximizer for the mean over all pairs of points.</p>
+
+      <section aria-labelledby="proof">
+        <h2 id="proof">How the proof works</h2>
+        <p><strong>Why three?</strong> At half the perimeter, a small elliptical deformation changes the normalized moment to second order by a term proportional to <i>p</i>(<i>p</i> − 3). This rules out every larger exponent. At three the term vanishes, so the calculation leaves the decisive case open. Proving the cubic bound suffices for every smaller power by the power-mean inequality.</p>
+        <p><strong>Short arcs.</strong> A chord vector is the integral of the unit tangent along its arc. On a circle the tangent turns at a constant rate. We undo that rotation before averaging the tangents. This gives a comparison that stays useful even for very short arcs, when ordinary averaging barely changes the low Fourier modes. <a href="mean-chords-2026-12-31.pdf#page=2">§§2–3</a></p>
+        <p><strong>Half the perimeter and nearby.</strong> For a half-period chord, a change in length leaves less speed available for turning. We quantify this trade-off in <a href="mean-chords-2026-12-31.pdf#page=7">§4</a>. Near half the perimeter, we show that a convex maximizer must be centrally symmetric. Reflect one endpoint through the center. The midpoint of the reflected point and the other endpoint now lies at a distance from the center equal to half the original chord length. The radial estimate then forces the maximizer close enough to a circle for a Fourier comparison to settle the case. <a href="mean-chords-2026-12-31.pdf#page=10">See Figure 1</a>.</p>
+        <p><strong>The remaining separations.</strong> We let the separation vary as well as the curve. At an interior maximum the first variation in the separation vanishes. This lets us move the endpoints in a way that damps the troublesome higher harmonics while leaving the first harmonics unchanged. <a href="mean-chords-2026-12-31.pdf#page=14">§6</a></p>
+        <p>The <a href="mean-chords-2026-12-31.pdf#page=17">applications in §7</a> cover space curves, independent random points and moments about the arclength centroid.</p>
       </section>
-      <section aria-labelledby="half-perimeter">
-        <h2 id="half-perimeter">Earlier note on half-perimeter chords</h2>
-        <p>I recalculated the second variation at the circle under planar perturbations of fixed perimeter, taking the endpoints of each chord half a perimeter apart. My calculation gives <i>p</i> = 3 as the first exponent at which a nontrivial mode changes sign.</p>
+
+      <section aria-labelledby="proof-update">
+        <h2 id="proof-update">Version history</h2>
+        <p><time datetime="2026-12-31">31 December 2026</time> · We posted the joint preprint with the proof of Theorem 1. This dated copy is a working manuscript and may be revised.</p>
+        <p><time datetime="2026-12-03">3 December 2026</time> · We announced a proof without computational certificates. The full statement of Theorem 1 was added on <time datetime="2026-12-04">4 December</time>.</p>
+        <p id="result"><time datetime="2026-12-01">1 December 2026</time> · Z. Yang, <a href="mean-chords.pdf?draft=1"><cite>Mean chords above the quadratic exponent</cite> (first draft, PDF, 3 pages)</a>. The first draft proves the inequality for 0 &lt; <i>p</i> ≤ 12/5. <span id="half-perimeter">A separate note on this page recorded the change of sign at three in the second variation for half-perimeter chords.</span></p>
       </section>
     </article>
   </main>

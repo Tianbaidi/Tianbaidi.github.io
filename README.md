@@ -1,6 +1,6 @@
 # Zhan Yang · 个人主页
 
-从头编写的静态个人主页。英文双栏、浅色纸面与普通衬线排版；桌面左侧为个人信息和文章索引，右侧为自我介绍与经历，手机端纵向排列，不依赖 Hamilton、Jekyll、JavaScript 或其他网站模板。[Tianbaidi.github.io]
+从头编写的静态个人主页。英文双栏、浅色纸面与普通衬线排版；桌面左侧为个人信息和文章索引，右侧为自我介绍与经历，手机端纵向排列，不依赖 Hamilton、Jekyll、JavaScript 或其他网站模板。Tianbaidi.github.io
 
 ## 本地查看
 
